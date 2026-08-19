@@ -1,0 +1,6 @@
+{
+  "name": "KDI AI Challenge",
+  "description": "App trò chơi sử dụng AI trong kiểm tra đánh giá, học tập chủ động và bảng xếp hạng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

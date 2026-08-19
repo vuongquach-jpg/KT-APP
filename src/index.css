@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body {
+  background-color: #F0F9FF;
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.vibrant-card {
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 8px 0 #E0F2FE;
+  border: 3px solid #BAE6FD;
+}
+
+.btn-vibrant {
+  transition: all 0.1s ease;
+  box-shadow: 0 6px 0 rgba(0,0,0,0.1);
+}
+
+.btn-vibrant:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 rgba(0,0,0,0.1);
+}
